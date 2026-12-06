@@ -2,7 +2,7 @@
 <br><br>
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Poppins&duration=1&pause=1000&color=FDABC4&center=true&vCenter=true&width=435&lines=sending+u+all+my+love" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&duration=1&pause=1000&color=FDABC4&center=true&vCenter=true&width=435&lines=sending+u+all+my+love" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
